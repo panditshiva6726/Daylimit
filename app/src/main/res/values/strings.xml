@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">LimitIt</string>
+    <string name="accessibility_service_description">LimitIt uses Accessibility to detect when a distracting app you selected is opened in the foreground so it can enforce your daily time limits, schedules, and Focus Mode.</string>
+    <string name="notification_channel_name">LimitIt Guard</string>
+    <string name="notification_channel_desc">Keeps LimitIt app blocking and Focus Mode countdown active.</string>
+    <string name="block_headline">Time\'s up! Go study</string>
+    <string name="block_close_button">Close &amp; Go Home</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_stats">Stats</string>
+</resources>

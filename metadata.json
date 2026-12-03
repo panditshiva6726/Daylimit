@@ -1,0 +1,6 @@
+{
+  "name": "LimitIt",
+  "description": "Focus & app blocker for Android with daily usage limits, schedules, Focus Mode, Strict Mode PIN, and real-time Accessibility blocking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
